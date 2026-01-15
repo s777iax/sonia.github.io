@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sonia's Portfolio</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="icon" href="../src/images/logo.png" type="../images/logo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- NAVIGATION -->
+    <nav id="navbar">
+        <div class="navbar logo">
+            <a href="../index.html#intro"><img src="../src/images/logo-dark.png" alt="Logo" class="img-logo" /></a>
+        </div>
+        <div class="navbar nav-links">
+            <a href="../index.html#about"><span class="font-code">01.</span> About</a>
+            <a href="../index.html#experience"><span class="font-code">02.</span> Experience</a>
+            <a href="../index.html#projects"><span class="font-code">03.</span> Projects</a>
+            <a href="../index.html#contact"><span class="font-code">04.</span> Contact</a>
+        </div>
+    </nav>
+    <section class="section project-overview">
+        <div class="container project-overview">
+            <h1>Trip Manager</h1>
+            <p>Planning a trip can be overwhelming and time-consuming, especially when organizing itineraries, managing
+                budgets, and finding reliable recommendations. Most travel apps lack an all-in-one solution, making trip
+                planning more complicated than it should be.
+
+                TripManager is a mobile app prototype designed to simplify travel planning. It focuses on helping users
+                organise itineraries, manage budgets, and collaborate with friends through a clean and intuitive
+                interface.
+            </p>
+            <h2>Technology Used</h2>
+            <ul>
+                <li>Figma</li>
+            </ul>
+            <h2>Key Features</h2>
+            <ul>
+                <li>Design of personalised day-by-day itineraries with time slots, allowing users to add, remove, and
+                    reorder activities.</li>
+                <li>Budget and expense tracking concept, including daily or overall budgets, expense categories (food,
+                    transport, accommodation), and cost-splitting for group trips.</li>
+                <li>Collaboration features that allow users to invite friends, plan trips together, and share
+                    itineraries via links or exportable PDFs.</li>
+                <li>Discovery and exploration of attractions, restaurants, and activities with the ability to save
+                    favourites and create collections.</li>
+                <li>Interactive map view to visualise destinations, plan routes, and navigate between itinerary
+                    locations.</li>
+            </ul>
+            <div class="link">
+                <a href="https://youtu.be/clpQhgKImK4" target="_blank" rel="noopener noreferrer"><i
+                        class="fa-solid fa-square-arrow-up-right"></i></i></i></a>
+                <p>Prototype Video Demo</p>
+            </div>
+        </div>
+    </section>
+    <hr />
+    <section class="section project-images">
+        <div class="container">
+            <h1>Design Process</h1>
+            <div class="img-group">
+                <h2>Low-Fi Wireframe</h2>
+                <p>Early layout exploration focusing on user flow, information hierarchy, and core features.</p>
+                <div class="img-grid">
+                    <img src="../src/images/trip_manager_lowfi.png" class="project-image"
+                        onclick="openLightbox(this.src)">
+                    <img src="../src/images/trip_manager_lowfi_2.png" class="project-image"
+                        onclick="openLightbox(this.src)">
+                    <img src="../src/images/trip_manager_lowfi_3.png" class="project-image"
+                        onclick="openLightbox(this.src)">
+                </div>
+            </div>
+        </div>
+        <div id="lightbox" onclick="closeLightbox()">
+            <img id="lightbox-img">
+        </div>
+    </section>
+
+    <section class="section project-images">
+        <div class="container">
+            <h1>Design Process</h1>
+            <div class="img-group">
+                <h2>High-Fi Wireframe</h2>
+                <p>Refined screens with visual styling, colours, and interactive components.</p>
+                <div class="img-grid">
+                    <img src="../src/images/trip_manager_highfi.png" class="project-image"
+                        onclick="openLightbox(this.src)">
+                    <img src="../src/images/trip_manager_highfi_2.png" class="project-image"
+                        onclick="openLightbox(this.src)">
+                </div>
+            </div>
+            <div class="img-group">
+                <h2>UI Kit</h2>
+                <p>
+                <p>Design system including colours, typography, buttons, and reusable components.</p>
+                </p>
+                <div class="img-grid">
+                    <img src="../src/images/trip_manager_ui_kit.png" class="project-image"
+                        onclick="openLightbox(this.src)">
+                </div>
+            </div>
+        </div>
+        <div id="lightbox" onclick="closeLightbox()">
+            <img id="lightbox-img">
+        </div>
+    </section>
+
+
+    <script>
+        function openLightbox(src) {
+            const lightbox = document.getElementById("lightbox");
+            const img = document.getElementById("lightbox-img");
+            img.src = src;
+            lightbox.style.display = "flex";
+        }
+
+        function closeLightbox() {
+            document.getElementById("lightbox").style.display = "none";
+        }
+    </script>
+
+</body>
+
+</html>

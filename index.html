@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sonia's Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="src/images/logo.png" type="images/logo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav id="navbar">
+        <div class="navbar logo">
+            <a href="#intro"><img src="src/images/logo-dark.png" alt="Logo" class="img-logo" /></a>
+        </div>
+        <div class="navbar nav-links">
+            <a href="#about"><span class="font-code">01.</span> About</a>
+            <a href="#experience"><span class="font-code">02.</span> Experience</a>
+            <a href="#projects"><span class="font-code">03.</span> Projects</a>
+            <a href="#contact"><span class="font-code">04.</span> Contact</a>
+        </div>
+    </nav>
+    <!-- INTRO -->
+    <section id="intro" class="section intro">
+        <div class="container intro">
+            <div>
+                <img src="src/images/my_illustration.png" alt="My illustration" class="img-illustration" />
+            </div>
+            <div class="intro-group">
+                <p>Hello! I am</p>
+                <h1 class="title">Sonia Yeong</h1>
+                <p>A final year Digital Design and Development student from Republic Polytechnic, specialising in
+                    full-stack development,
+                    with a stronger focus on backend systems and API design, and a solid foundation in UI/UX.</p>
+                <a href="#projects" class="btn">View Projects</a>
+            </div>
+        </div>
+    </section>
+    <hr />
+
+    <!-- ABOUT -->
+    <section id="about" class="section about">
+        <div class="container about">
+            <div class="header">
+                <h2><span class="font-code">01.</span> About Me</h2>
+            </div>
+            <p>
+                I'm a Digital Design and Development student who enjoys building things for the web and bringing
+                ideas
+                to life through code. I like working on full-stack projects, with a stronger interest in backend
+                logic,
+                while still caring about how users experience the final product.
+                I'm always curious and enjoy learning new tools and technologies in my own time, whether through
+                school
+                projects or small experiments. I hope to continue growing as a developer and gain real-world
+                experience
+                building useful and meaningful applications.
+            </p>
+            <p>Tech I work with:</p>
+            <ul class="tech-list">
+                <li>Frontend - <span class="font-code">React, JavaScript</span></li>
+                <li>Backend - <span class="font-code">Node.js, Express</span></li>
+                <li>Database - <span class="font-code">PostgreSQL, MongoDB</span></li>
+                <li>Others - <span class="font-code">REST APIs, Python</span></li>
+            </ul>
+        </div>
+    </section>
+    <hr />
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section experience">
+        <div class="container experience">
+            <div class="header">
+                <h2><span class="font-code">02.</span> My Experiences</h2>
+            </div>
+            <div class="exp-card">
+                <div class="exp-role">
+                    <h3>Software Tester Intern</h3>
+                    <span class="font-code">Razer Inc.</span>
+                    <p class="exp-date">Mar 2025 – Aug 2025</p>
+                    <ul>
+                        <li>Conducted functional, regression, and verification testing to identify issues and ensure
+                            product stability.</li>
+                        <li>Designed and executed comprehensive test cases for new features, contributing to
+                            detailed
+                            test
+                            suites and quality coverage.</li>
+                        <li>Collaborated with international teams (Singapore, China, Vietnam) to resolve software
+                            issues.</li>
+                        <li>Managed pre-release testing, maintained test documentation, and supported quality
+                            improvement.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="exp-card">
+                <div class="exp-role">
+                    <h3>IT Support Technician Intern</h3>
+                    <span class="font-code">Micro 200</span>
+                    <p class="exp-date">Mar 2022 – Aug 2022</p>
+                    <ul>
+                        <li>Assisted MOE schools in deploying new laptops, including software installation, account
+                            setup, and network configuration.</li>
+                        <li>Provided on-site support to guide staff through device setup and ensure smooth handover.
+                        </li>
+                        <li>Handled secure data removal from old devices by removing drives and following data
+                            disposal
+                            protocols.</li>
+                        <li>Maintained documentation and inventory to ensure compliance with data security
+                            standards.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    <hr />
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section projects">
+        <div class="container projects">
+            <div class="header">
+                <h2><span class="font-code">03.</span> Past Projects</h2>
+            </div>
+
+            <!-- PROJECT: 1 -->
+            <div class="projects-group">
+                <div class="project-card">
+                    <a href="projects/incident-tracker-system.html">
+                        <img src="src/images/incident_tracker_system.png" alt="Incident Report System Screenshot"
+                            class="project-img" />
+                        <div class="project-details">
+                            <h3>Incident Report System</h3>
+                            <p class="project-description">A role-based web application for submitting and managing
+                                incident reports through an admin dashboard.</p>
+                            <p class="tech"><span class="font-code">React.js, Node.js, Express, PostgreSQL</span>
+                            </p>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- PROJECT: 2 -->
+                <div class="project-card">
+                    <a href="projects/course-enrolment-portal.html">
+                        <img src="src/images/course_enrolment_portal.png" alt="RP Course Enrolment Portal Screenshot"
+                            class="project-img" />
+                        <div class="project-details">
+                            <h3>RP Course Enrolment Portal</h3>
+                            <p class="project-description">Frontend web app to browse Republic Polytechnic SOI
+                                courses
+                                and
+                                save favourite programmes.</p>
+                            <p class="tech"><span class="font-code">React.js</span></p>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- PROJECT: 3 -->
+                <div class="project-card">
+                    <a href="projects/trip-manager.html">
+                        <img src="src/images/trip_manager.png" alt="Trip Manager Screenshot" class="project-img" />
+                        <div class="project-details">
+                            <h3>TripManager</h3>
+                            <p class="project-description">TripManager is a mobile app prototype designed to make
+                                travel
+                                planning
+                                simple and stress-free</p>
+                            <p class="tech"><span class="font-code">Figma</span></p>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- PROJECT: 4 -->
+                <div class="project-card">
+                    <a href="projects/style-shop.html">
+                        <img src="src/images/style_shop.png" alt="Trip Manager Screenshot" class="project-img" />
+                        <div class="project-details">
+                            <h3>StyleShop</h3>
+                            <p class="project-description">StyleShop is a mobile app prototype designed to provide a
+                                user-friendly shopping experience for fashion
+                                and lifestyle products.</p>
+                            <p class="tech"><span class="font-code">Figma</span></p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <hr />
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+        <div class="container contact">
+            <div class="header">
+                <h2><span class="font-code">04.</span> Let's Connect!</h2>
+            </div>
+            <p>Thanks for checking out my portfolio. Feel free to reach out if you'd like to connect or learn more
+                about
+                my work. 🫡</p>
+            <div class="socials">
+                <a href="mailto:soniaykm@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+                <a href="https://www.linkedin.com/in/sonia-y-6a221527a/" target="_blank" rel="noopener noreferrer"><i
+                        class="fa-brands fa-linkedin"></i></a>
+                <a href="https://github.com/s777iax" target="_blank" rel="noopener noreferrer"><i
+                        class="fa-brands fa-github"></i></a>
+            </div>
+        </div>
+        <p class="footer-text">&copy; 2025 Sonia Yeong</p>
+    </section>
+</body>
+
+</html>

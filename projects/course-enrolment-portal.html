@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sonia's Portfolio</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="icon" href="../src/images/logo.png" type="../images/logo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- NAVIGATION -->
+    <nav id="navbar">
+        <div class="navbar logo">
+            <a href="../index.html#intro"><img src="../src/images/logo-dark.png" alt="Logo" class="img-logo" /></a>
+        </div>
+        <div class="navbar nav-links">
+            <a href="../index.html#about"><span class="font-code">01.</span> About</a>
+            <a href="../index.html#experience"><span class="font-code">02.</span> Experience</a>
+            <a href="../index.html#projects"><span class="font-code">03.</span> Projects</a>
+            <a href="../index.html#contact"><span class="font-code">04.</span> Contact</a>
+        </div>
+    </nav>
+    <section class="section project-overview">
+        <div class="container project-overview">
+            <h1>Course Enrolment Portal</h1>
+            <p>A frontend web application that allows users to explore Republic Polytechnic's School of Infocomm (SOI)
+                courses and save their favourite programmes for easy reference. The portal uses mock API data to
+                simulate real-world course information, demonstrating how a frontend system can fetch, display, and
+                manage data in a clean and user-friendly interface.
+            </p>
+            <h2>Tech Stack</h2>
+            <ul>
+                <li>React</li>
+            </ul>
+            <h2>Key Features</h2>
+            <ul>
+                <li>Browse and view detailed information for Republic Polytechnic SOI courses, including FAQ</li>
+                <li>Search and filter courses by category or keywords</li>
+                <li>Save and manage favourite courses for quick access</li>
+            </ul>
+            <div class="links-group">
+                <div class="link">
+                    <a href="https://github.com/s777iax/course-enrolment-portal/tree/master" target="_blank"
+                        rel="noopener noreferrer"><i class="fa-brands fa-github"></i></a>
+                    <p>Link to source code</p>
+                </div>
+                <div class="link">
+                    <a href="https://course-enrolment-portal-tawny.vercel.app/" target="_blank"
+                        rel="noopener noreferrer"><i class="fa-solid fa-square-arrow-up-right"></i></i></i></a>
+                    <p>Live Demo</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <hr />
+    <section class="section project-images">
+        <div class="container">
+            <h1>Screenshots</h1>
+            <div class="img-group">
+                <h2>Course Browsing & Favourites</h2>
+                <p>
+                    Screenshots of the interface for browsing SOI courses, viewing FAQs, and bookmarking favourite
+                    programmes for quick access.
+                </p>
+                <div class="img-grid">
+                    <img src="../src/images/course_enrolment_portal.png" class="project-image"
+                        onclick="openLightbox(this.src)">
+                    <img src="../src/images/course_enrolment_portal_2.png" class="project-image"
+                        onclick="openLightbox(this.src)">
+                    <img src="../src/images/course_enrolment_portal_3.png" class="project-image"
+                        onclick="openLightbox(this.src)">
+                    <img src="../src/images/course_enrolment_portal_4.png" class="project-image"
+                        onclick="openLightbox(this.src)">
+                </div>
+            </div>
+        </div>
+        <div id="lightbox" onclick="closeLightbox()">
+            <img id="lightbox-img">
+        </div>
+    </section>
+
+
+    <script>
+        function openLightbox(src) {
+            const lightbox = document.getElementById("lightbox");
+            const img = document.getElementById("lightbox-img");
+            img.src = src;
+            lightbox.style.display = "flex";
+        }
+
+        function closeLightbox() {
+            document.getElementById("lightbox").style.display = "none";
+        }
+    </script>
+
+</body>
+
+</html>

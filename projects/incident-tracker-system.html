@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sonia's Portfolio</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="icon" href="../src/images/logo.png" type="../images/logo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- NAVIGATION -->
+    <nav id="navbar">
+        <div class="navbar logo">
+            <a href="../index.html#intro"><img src="../src/images/logo-dark.png" alt="Logo" class="img-logo" /></a>
+        </div>
+        <div class="navbar nav-links">
+            <a href="../index.html#about"><span class="font-code">01.</span> About</a>
+            <a href="../index.html#experience"><span class="font-code">02.</span> Experience</a>
+            <a href="../index.html#projects"><span class="font-code">03.</span> Projects</a>
+            <a href="../index.html#contact"><span class="font-code">04.</span> Contact</a>
+        </div>
+    </nav>
+    <section class="section project-overview">
+        <div class="container project-overview">
+            <h1>Incident Tracker System</h1>
+            <p>A role-based web application that allows users to report incidents and enables administrators to monitor,
+                prioritise, and manage cases through a central dashboard.
+
+                This system supports two roles: users and administrators. Users can securely log in, submit incident
+                reports, and track their status. Administrators access a dashboard that highlights high-severity cases,
+                provides incident summaries powered by Ollama, and allows status updates for efficient case management.
+            </p>
+            <h2>Tech Stack</h2>
+            <ul>
+                <li>React</li>
+                <li>Node.js</li>
+                <li>Express</li>
+                <li>PostgreSQL</li>
+                <li>JWT</li>
+                <li>Ollama (Text Summarisation)</li>
+            </ul>
+            <h2>Key Features</h2>
+            <ul>
+                <li>Secure authentication with role-based access (User / Admin)</li>
+                <li>Incident submission with severity indicators</li>
+                <li>Real-time status tracking (Open, In Progress, Resolved)</li>
+                <li>Admin dashboard with prioritisation of high-severity cases</li>
+                <li>AI-powered incident summaries for faster review</li>
+            </ul>
+            <div class="link">
+                <a href="https://github.com/s777iax/incident-tracker-system" target="_blank"
+                    rel="noopener noreferrer"><i class="fa-brands fa-github"></i></a>
+                <p>Link to source code + video demo</p>
+            </div>
+        </div>
+    </section>
+    <hr />
+    <section class="section project-images">
+        <div class="container">
+            <h1>Screenshots</h1>
+            <div class="img-group">
+                <h2>Admin View</h2>
+                <p>Provides administrators with a dashboard to review incoming incidents, prioritise high-severity
+                    cases, generate
+                    AI summaries, and update incident statuses.</p>
+                <div class="img-grid">
+                    <img src="../src/images/incident_tracker_system.png" class="project-image"
+                        onclick="openLightbox(this.src)">
+                    <img src="../src/images/incident_tracker_system_2.png" class="project-image"
+                        onclick="openLightbox(this.src)">
+                </div>
+            </div>
+            <div class="img-group">
+                <h2>User View</h2>
+                <p>Allows users to log in, submit incident reports, and track the status of their submitted
+                    cases.</p>
+                <div class="img-grid">
+                    <img src="../src/images/incident_tracker_system_3.png" class="project-image"
+                        onclick="openLightbox(this.src)">
+                    <img src="../src/images/incident_tracker_system_4.png" class="project-image"
+                        onclick="openLightbox(this.src)">
+                </div>
+            </div>
+        </div>
+        <div id="lightbox" onclick="closeLightbox()">
+            <img id="lightbox-img">
+        </div>
+    </section>
+
+
+    <script>
+        function openLightbox(src) {
+            const lightbox = document.getElementById("lightbox");
+            const img = document.getElementById("lightbox-img");
+            img.src = src;
+            lightbox.style.display = "flex";
+        }
+
+        function closeLightbox() {
+            document.getElementById("lightbox").style.display = "none";
+        }
+    </script>
+
+</body>
+
+</html>
