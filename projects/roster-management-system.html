@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sonia's Portfolio</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="icon" href="../src/images/logo.png" type="../images/logo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- NAVIGATION -->
+    <nav id="navbar">
+        <div class="navbar logo">
+            <a href="../index.html#intro"><img src="../src/images/logo-dark.png" alt="Logo" class="img-logo" /></a>
+        </div>
+        <div class="navbar nav-links">
+            <a href="../index.html#about"><span class="font-code">01.</span> About</a>
+            <a href="../index.html#experience"><span class="font-code">02.</span> Experience</a>
+            <a href="../index.html#projects"><span class="font-code">03.</span> Projects</a>
+            <a href="../index.html#contact"><span class="font-code">04.</span> Contact</a>
+        </div>
+    </nav>
+    <section class="section project-overview">
+        <div class="container project-overview">
+            <h1>Roster Management System (FYP – In Progress)</h1>
+            <p>A full-stack web application developed as a Final Year Project for KK Women's and Children's Hospital
+                (KKH), aimed at replacing the existing Excel-based manual rostering process. The system provides a
+                centralised platform for managing staff schedules, shift assignments, and leave approvals, helping to
+                streamline operations and reduce manual errors in a clinical environment.
+            </p>
+            <h2>Tech Stack</h2>
+            <ul>
+                <li>React</li>
+                <li>Node.js, Express</li>
+                <li>PostgreSQL</li>
+            </ul>
+            <h2>Key Features</h2>
+            <ul>
+                <li>Role-based access for administrators and staff users</li>
+                <li>Shift scheduling and roster management through an admin dashboard</li>
+                <li>Leave application and approval workflow</li>
+                <li>View and track upcoming shifts and leave status</li>
+                <li>Centralised database for staff, departments, and schedules</li>
+            </ul>
+            <!-- <div class="links-group">
+                <div class="link">
+                    <a href="https://github.com/s777iax/course-enrolment-portal/tree/master" target="_blank"
+                        rel="noopener noreferrer"><i class="fa-brands fa-github"></i></a>
+                    <p>Link to source code</p>
+                </div>
+                <div class="link">
+                    <a href="https://course-enrolment-portal-tawny.vercel.app/" target="_blank"
+                        rel="noopener noreferrer"><i class="fa-solid fa-square-arrow-up-right"></i></i></i></a>
+                    <p>Live Demo</p>
+                </div>
+            </div> -->
+        </div>
+    </section>
+    <hr />
+    <section class="section project-images">
+        <div class="container">
+            <h1>Screenshots</h1>
+            <div class="img-group">
+                <h2>Admin View</h2>
+                <p>
+                    Screenshots of the administrative interface for managing staff rosters, reviewing leave requests,
+                    and
+                    overseeing shift allocations across departments.
+                </p>
+                <div class="img-grid">
+                    <img src="../src/images/admin_kkh_home.png" class="project-image" onclick="openLightbox(this.src)">
+                    <img src="../src/images/admin_kkh_schedule.png" class="project-image"
+                        onclick="openLightbox(this.src)">
+                    <img src="../src/images/admin_kkh_leave_request.png" class="project-image"
+                        onclick="openLightbox(this.src)">
+                </div>
+            </div>
+        </div>
+        <div id="lightbox" onclick="closeLightbox()">
+            <img id="lightbox-img">
+        </div>
+    </section>
+
+    <section class="section project-images">
+        <div class="container">
+            <h1>Screenshots</h1>
+            <div class="img-group">
+                <h2>Staff View</h2>
+                <p>
+                    Screenshots of the staff interface for viewing assigned shifts, submitting leave requests, and
+                    tracking approval status.
+                </p>
+                <div class="img-grid">
+                    <img src="../src/images/user_kkh_home.png" class="project-image" onclick="openLightbox(this.src)">
+                    <img src="../src/images/user_kkh_schedule.png" class="project-image"
+                        onclick="openLightbox(this.src)">
+                    <img src="../src/images/user_kkh_leave_request.png" class="project-image"
+                        onclick="openLightbox(this.src)">
+                    <img src="../src/images/user_kkh_shift_request.png" class="project-image"
+                        onclick="openLightbox(this.src)">
+                </div>
+            </div>
+        </div>
+        <div id="lightbox" onclick="closeLightbox()">
+            <img id="lightbox-img">
+        </div>
+    </section>
+
+
+    <script>
+        function openLightbox(src) {
+            const lightbox = document.getElementById("lightbox");
+            const img = document.getElementById("lightbox-img");
+            img.src = src;
+            lightbox.style.display = "flex";
+        }
+
+        function closeLightbox() {
+            document.getElementById("lightbox").style.display = "none";
+        }
+    </script>
+
+</body>
+
+</html>
